@@ -4,7 +4,7 @@
 
 **Rename items, write lore, and save reusable templates, all in-game.**
 
-[![Minecraft 26.3](https://img.shields.io/badge/Minecraft-26.3-FF0368?style=flat-square)](#compatibility)
+[![Minecraft 26.4](https://img.shields.io/badge/Minecraft-26.4-FF0368?style=flat-square)](#compatibility)
 [![Spigot | Paper | Purpur](https://img.shields.io/badge/Spigot%20%7C%20Paper%20%7C%20Purpur-supported-4ECDC4?style=flat-square)](#compatibility)
 [![Java 25](https://img.shields.io/badge/Java-25-7209B7?style=flat-square)](#building-from-source)
 [![Latest release](https://img.shields.io/github/v/release/bite-size/BiteRename?style=flat-square&color=FF0368&label=release)](https://github.com/bite-size/BiteRename/releases)
@@ -187,7 +187,7 @@ If `plugins/LRename/templates.yml` exists the first time BiteRename starts, its 
 
 | | |
 |---|---|
-| **Minecraft** | 26.3 |
+| **Minecraft** | 26.4 |
 | **Servers** | Spigot, Paper, and Purpur |
 | **Java** | 25 |
 | **Optional** | Vault (or VaultUnlocked) with an economy plugin, PlaceholderAPI |

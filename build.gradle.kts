@@ -9,10 +9,10 @@ plugins {
 }
 
 group = "gg.bitesize"
-version = "1.0.0"
+version = "1.1.0"
 
 // Minecraft version used by every test server task (runServer, runPurpur, runSpigot)
-val testServerVersion = "26.3"
+val testServerVersion = "26.4"
 
 repositories {
     mavenCentral()
@@ -25,7 +25,7 @@ repositories {
 
 dependencies {
     // Spigot API is the common surface of Spigot, Paper, and Purpur
-    compileOnly("org.spigotmc:spigot-api:26.3-R0.1-SNAPSHOT")
+    compileOnly("org.spigotmc:spigot-api:26.4-R0.1-SNAPSHOT")
 
     // Downloaded at runtime via plugin.yml `libraries`
     compileOnly(kotlin("stdlib"))

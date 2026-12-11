@@ -1,7 +1,7 @@
 name: BiteRename
 version: '${version}'
 main: gg.bitesize.rename.BiteRename
-api-version: '26.3'
+api-version: '26.4'
 description: Rename items, edit lore, and save reusable templates.
 author: bitesize
 website: https://bitesize.gg
